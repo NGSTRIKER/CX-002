@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "colab-vllm": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Colab vLLM",
+      "options": {
+        "baseURL": "https://REPLACE_WITH_TRYCLOUDFLARE_URL/v1",
+        "apiKey": "REPLACE_WITH_API_KEY"
+      },
+      "models": {
+        "OpenUncensored/Qwen4-35B-A3B-Uncensored": {
+          "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored"
+        }
+      }
+    }
+  },
+  "model": "colab-vllm/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y", "@playwright/mcp@latest"],
+      "enabled": true
+    }
+  }
+}
