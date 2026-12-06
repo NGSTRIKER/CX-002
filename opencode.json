@@ -9,13 +9,17 @@
         "apiKey": "REPLACE_WITH_API_KEY"
       },
       "models": {
-        "OpenUncensored/Qwen4-35B-A3B-Uncensored": {
-          "name": "OpenUncensored/Qwen4-35B-A3B-Uncensored"
+        "Qwen/Qwen3.5-9B": {
+          "name": "Qwen/Qwen3.5-9B",
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          }
         }
       }
     }
   },
-  "model": "colab-vllm/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "model": "colab-vllm/Qwen/Qwen3.5-9B",
   "mcp": {
     "playwright": {
       "type": "local",
